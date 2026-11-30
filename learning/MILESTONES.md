@@ -238,13 +238,13 @@ The first 12 milestones build the shared framework from a replaced carrier to lo
 
 **Central question.** What does the receiver do on a single damaged block?
 
-**Understanding target.** Measure the checks, select a tentative representative, and group all compatible labels according to their residual logical action. Project the flag onto the mutually orthogonal spans for those classes and apply the corresponding correction. Explain why an independent early measurement would reduce a four-dimensional flag to four useful classical symbols.
+**Understanding target.** Measure the checks, select a tentative representative, and group all compatible labels according to their residual logical action. Project the flag onto the mutually orthogonal spans for those classes and apply the corresponding correction. When the syndrome is delayed, test the apex line early and explain why a qutrit and one classical bit preserve exact recovery.
 
 **Dependencies.** [M05](#m05-syndrome-and-residual-correction), [M08](#m08-exact-state-discrimination), [M15](#m15-the-quantum-flag-space), [M18](#m18-the-nine-pair-code), [M19](#m19-the-physical-conflict-graph).
 
-**Conceptual connection.** Following the two worked syndromes shows how the same register supports a coordinate measurement and a rotated subspace measurement.
+**Conceptual connection.** The worked syndromes use different flag measurements. The edge constraints for an early instrument show why keeping only a qubit cannot support both kinds of correction for the full event set.
 
-**Sources.** [Worked syndromes](WORKED_EXAMPLE.md) · [Syndrome-conditioned decoder](../science/construction.md#syndrome-conditioned-decoder) · [Early measurement argument](../science/construction.md#reading-the-flag-after-the-syndrome)
+**Sources.** [Worked syndromes](WORKED_EXAMPLE.md) · [Syndrome-conditioned decoder](../science/construction.md#syndrome-conditioned-decoder) · [One-block memory proof](../science/delayed-flag-memory.md#one-block-diagonal-constraint)
 
 ### M21 Exact one-shot costs
 
@@ -274,13 +274,13 @@ The first 12 milestones build the shared framework from a replaced carrier to lo
 
 **Central question.** How do the one-shot graph quantities determine rates over many uses?
 
-**Understanding target.** Explain why fractional chromatic number controls fixed-length coloring of OR powers. Use the rational value $`46/11`$ for the classical rate and tensor flags plus enlarged cliques for the quantum rate.
+**Understanding target.** Explain why fractional chromatic number controls fixed-length coloring of OR powers. Use $`46/11`$ for the classical transmission rate and tensor flags plus enlarged cliques for the quantum transmission rate. Then use the apex sectors to pack the incoming flag for three blocks into five retained qubits and three classical outcomes.
 
 **Dependencies.** [M09](#m09-colorings-and-orthogonal-representations), [M10](#m10-one-shot-dimensions-and-coding-rates), [M21](#m21-exact-one-shot-costs), [M22](#m22-product-replacement-events).
 
-**Conceptual connection.** The separate rates are two qubits and $`\log_2(46/11)`$ bits per event for the repeated supplied encoder.
+**Conceptual connection.** The quantum transmission rate is two qubits per event. The asymptotic coherent storage rate before the syndrome is $`\log_2 3`$ qubits per event with a classical record.
 
-**Sources.** [One-shot and repeated-use costs](../science/rates.md) · [Reproduce the checks](../verification/README.md)
+**Sources.** [One-shot and repeated-use costs](../science/rates.md) · [Repeated-block storage](../science/delayed-flag-memory.md#constructive-storage-and-classical-cost) · [Reproduce the checks](../verification/README.md)
 
 ### M24 A colliding pair forces finite error
 
@@ -358,10 +358,10 @@ The first 12 milestones build the shared framework from a replaced carrier to lo
 
 **Central question.** When does a quantum flag need fewer dimensions than a classical alphabet?
 
-**Understanding target.** Reconstruct the route from replacement events through cross terms, graph realization, syndrome-dependent decoding and exact rates. State the one-shot counts, the scope of the finite-noise comparison and how the answer changes with encoder redesign.
+**Understanding target.** Reconstruct the route from replacement events through cross terms, graph realization, syndrome-dependent decoding and exact rates. State the one-shot transmission and storage costs, the scope of the finite-noise comparison and how the transmission answer changes with encoder redesign.
 
 **Dependencies.** [M12](#m12-the-complete-operational-problem), [M21](#m21-exact-one-shot-costs), [M23](#m23-exact-regularized-rates), [M25](#m25-reading-a-finite-robustness-guarantee), [M26](#m26-why-every-encoder-needs-some-flag), [M27](#m27-a-redesigned-encoder-with-a-one-bit-flag), [M28](#m28-what-check-locality-constrains), [M29](#m29-foundations-construction-and-verification).
 
 **Conceptual connection.** One operational account now links physical noise, the decoder's local information and the cost of the monitor's message.
 
-**Sources.** [Model and exact graph criterion](../science/model.md) · [Nine-pair construction and decoder](../science/construction.md) · [One-shot and repeated-use costs](../science/rates.md) · [Finite fidelity and noise](../science/robustness.md)
+**Sources.** [Model and exact graph criterion](../science/model.md) · [Nine-pair construction and decoder](../science/construction.md) · [One-shot and repeated-use costs](../science/rates.md) · [Delayed flag memory](../science/delayed-flag-memory.md) · [Finite fidelity and noise](../science/robustness.md)

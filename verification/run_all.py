@@ -6,6 +6,8 @@ from fractions import Fraction
 from functools import cache
 from itertools import combinations, combinations_with_replacement, product
 
+from delayed_flag_memory import check_delayed_flag_memory
+
 
 RAYS = (
     (0, 0, 1, 0), (0, 1, -1, 0), (0, 1, 0, 0), (0, 1, 1, 0),
@@ -324,6 +326,7 @@ def main():
     edges, supports, blocks = geometry()
     fractional = check_coloring(edges)
     print(f"Nine-block code, {len(edges)} conflicts, fractional chromatic number {fractional}")
+    check_delayed_flag_memory(edges, RAYS, AXES, APEX)
     alternate_edges = check_alternate_code(supports, 2 * blocks)
     print(f"Alternate code conflicts: {sorted(alternate_edges)}")
     table, denominator = check_syndromes(supports, blocks, edges)

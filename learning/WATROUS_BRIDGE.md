@@ -11,6 +11,7 @@ The educational anchor is **John Watrous, *The Theory of Quantum Information***,
 | Logical quantum data and an untouched reference, M01 | [Sections 2.1.2–2.1.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) | Density operators, partial trace, and purification explain what full recovery must preserve. |
 | Replacement events and channel representations, M02 and M06 | [Sections 2.2.1–2.2.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) | Kraus and Stinespring representations describe the same channel. The Kraus span is enough to test exact recovery for a code. |
 | Syndrome and flag measurements, M05, M08, M20 | [Sections 2.3.1–2.3.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf), [Sections 3.1.1–3.1.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) | Effects give outcome probabilities. Orthogonal support allows a measurement to distinguish alternatives with certainty. |
+| Quantum and classical storage before the syndrome, M20 and M23 | [Sections 2.2.2–2.2.3 and 2.3.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) | Kraus representations account for the quantum output of a measurement and its observed outcome. Isometries pack a known subspace while preserving its inner products. |
 | Correction with environmental information, M12–M15 | [Section 4.1.1, pp. 205–208](https://cs.uwaterloo.ca/~watrous/TQI/TQI.4.pdf) | A measurement of a Stinespring environment can supply information for channel correction. Here that role is played by a monitor with access to a specified event label. |
 | Entanglement fidelity and perturbations, M11, M24–M25 | [Sections 3.2.3 and 3.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) | Watrous's mapping fidelity supplies the purification-based comparison. The completely bounded trace norm quantifies receiver effects of channel perturbations. |
 | Incompatible recoveries after disjoint losses, M26 | [Section 7.2.2, remark following Theorem 7.28](https://cs.uwaterloo.ca/~watrous/TQI/TQI.7.pdf) | Two perfect decoders on disjoint sets would implement perfect copying of an unknown pure state. |
@@ -22,6 +23,7 @@ The educational anchor is **John Watrous, *The Theory of Quantum Information***,
 | $`u`$, $`u^*`$, $`uu^*`$ | $`\lvert\psi\rangle`$, $`\langle\psi\rvert`$, $`\lvert\psi\rangle\langle\psi\rvert`$ | A vector, its adjoint, and its pure-state projector. |
 | $`A_a`$ in a Kraus sum | $`E_{v,a}`$ | An operator for a channel branch conditional on event $`v`$. |
 | $`\mu(a)`$ | A syndrome projector or a flag effect | The positive operator whose expectation gives the corresponding outcome probability. |
+| Kraus operators with an outcome stored in an orthogonal register | $`K_{b,j}`$ | The early flag operation retains outcome $`b`$ and a quantum register. The index $`j`$ is internal to that operation. |
 | $`\mathrm{Tr}_{\mathcal Z}`$ | $`\mathrm{Tr}_{S_v}`$ when modeling a replacement | Discard the systems at the specified positions before inserting fresh maximally mixed carriers. |
 | $`F(\Phi,\rho)`$ in Definition 3.30 | $`F_e(\Phi)`$ at $`\rho=I/2`$ | Here $`F_e`$ is the **square** of Watrous's mapping fidelity. |
 | Completely bounded trace norm | $`\lVert\cdot\rVert_\diamond`$ | Distance convention used to compare channels while retaining a reference. |
@@ -40,6 +42,10 @@ The Knill–Laflamme criterion tests whether $`PE_{v,a}^\dagger E_{w,b}P`$ is pr
 \langle f_v\mid f_w\rangle\,PE_{v,a}^\dagger E_{w,b}P.
 ```
 Orthogonal flags therefore remove the cross term exactly where it prevents recovery. The project turns the requirement into a graph on event labels, constructs a stabilizer code whose graph has a known separation, and gives an explicit recovery measurement. These steps use the project proofs and primary results alongside Watrous's general channel formalism. [Exact criterion](../science/model.md) · [Construction](../science/construction.md)
+
+## Keep a flag before the syndrome arrives
+
+Treat the observed outcome as a separate classical register. Within one outcome, the output supports of a pair of conflicting flags must remain orthogonal, including across different unobserved Kraus terms. This turns exact recovery into constraints on matrix elements of $`K_{b,j}^\dagger K_{b,\ell}`$. For the four-dimensional flag, the clique and the four-color graph force the diagonal entries on the three nonapex dimensions to agree. The receiver can test the apex line early and retain the full three-dimensional complement as needed. The [memory theorem](../science/delayed-flag-memory.md) extends the argument to independent replacement blocks and charges classical storage separately.
 
 ## Read the fidelity convention before comparing protocols
 

@@ -18,6 +18,12 @@ R_{\mathrm q}=2\ \text{qubits},\qquad R_{\mathrm c}=\log_2(46/11)\ \text{bits}.
 
 The model gives the monitor the event label alone. The decoder receives the replacement qubits without location markers. Communication is one-way, without preshared entanglement. Exact recovery uses perfect syndrome operations and a noiseless flag link. With the supplied code and ray flags, the quantum protocol beats two perfect classical bits for heralded whole-flag erasure probability below $`2/1643`$, or unheralded flag depolarization probability below $`1/1516`$ with an optimized decoder.
 
+## When the syndrome is delayed
+
+If the receiver processes the flag before seeing the data or syndrome, a four-dimensional transmission can be reduced to a qutrit and one classical bit for exact recovery of one block. One retained qubit is insufficient even with unlimited classical storage. For three independent blocks, six transmitted qubits can be packed into five retained qubits and a three-symbol classical record.
+
+The [memory theorem](science/delayed-flag-memory.md) gives the exact tradeoff for independent blocks of the supplied encoder, including jointly encoded flags of minimum incoming dimension. [Quantum-Delayed-Syndrome-Decoder](https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder) studies the same timing question for supplied nonorthogonal site flags.
+
 ## Read the science
 
 - [Model and exact flag costs](science/model.md) defines which pairs of events require distinguishable messages.
