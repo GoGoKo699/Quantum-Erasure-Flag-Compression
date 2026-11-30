@@ -8,6 +8,7 @@
 - [Model and Knill–Laflamme criterion](science/model.md)
 - [Code, syndrome decoder and re-encoding](science/construction.md)
 - [Independent repetitions and flag rates](science/rates.md)
+- [Exact coherent and classical storage before the syndrome](science/delayed-flag-memory.md)
 - [Classical fidelity and flag noise](science/robustness.md)
 - [Attribution and related work](science/related-work.md)
 

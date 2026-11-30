@@ -10,8 +10,12 @@
 
 [Mančinska and Roberson](https://arxiv.org/abs/1801.03542) supply the Yu–Oh orthogonality example with a universal vertex. It has ordinary chromatic number five and orthogonal rank four. The lower bound of four follows from the clique consisting of the three coordinate-axis rays and the universal vertex. The [known fractional chromatic number](https://doi.org/10.1515/spma-2025-0060) is $`46/11`$. The finite verification includes rational certificates for it. Ordinary orthogonal rank and entanglement-assisted quantum chromatic number describe different communication resources. The flags used here require only an unassisted four-dimensional channel.
 
+## Storage before the syndrome
+
+[Ballester, Wehner and Winter](https://arxiv.org/abs/quant-ph/0608014) study state discrimination with side information that arrives after a bounded quantum record must be chosen. The [exact memory theorem](delayed-flag-memory.md) determines that record for the correction graph of the supplied erasure code. It preserves the reference-entangled payload under every replacement event and permits arbitrary minimum-dimension incoming encodings, including joint encodings over repeated blocks.
+
 ## Nearby recovery interfaces
 
 - [Quantum Erasure Recovery Compiler](https://github.com/GoGoKo699/Quantum-Erasure-Recovery-Compiler) receives the erasure mask and minimizes the number or cost of recovery gates. Here the monitor message is charged and hides the realized mask from the data interface.
 - [Correlated Erasure Capacity](https://github.com/GoGoKo699/Correlated-Erasure-Capacity) studies rates with complete location flags and optimized channel codes. The rate in this project measures monitor communication for independent uses of a fixed data encoder.
-- [Quantum Delayed Syndrome Decoder](https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder) starts with supplied nonorthogonal error records and a delay before the syndrome becomes available. Its streaming interface asks how much coherent memory to retain. Here a monitor chooses a flag for the whole event, and the decoder must recover the unknown logical qubit exactly.
+- [Quantum-Delayed-Syndrome-Decoder](https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder) starts with supplied nonorthogonal error records and a delay before the syndrome becomes available. Its streaming decoder preserves the minimum-error benchmark. The erasure memory theorem asks how the receiver stores an exact monitor message before the syndrome.
