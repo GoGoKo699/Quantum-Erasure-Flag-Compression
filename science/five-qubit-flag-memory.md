@@ -1,0 +1,16 @@
+# One qubit of hidden-pair metadata at Singleton saturation
+
+For the fixed five-qubit $`[[5,1,3]]`$ code, uniformly replace one of its ten pairs by maximally mixed qubits. A monitor knowing only the pair sends one unassisted qubit before any data or syndrome arrive. Measuring this qubit early, even with unlimited classical storage and optimized flag states, gives optimal all-trial entanglement fidelity $`41/80`$. Retaining it allows $`(47+9\sqrt5)/128`$ (approximately 0.524411), the exact optimum with binary final flag decisions and also the unrestricted recovery optimum for the specified ten equatorial flags. The effective flag POVM then has one nonzero correction effect for the zero syndrome and two for each of the other fifteen. The global optimum allowing arbitrary flag states and joint recovery obeys $`(47+9\sqrt5)/128\le F_e^*\le0.52795`$; see the central proof for the exact converse. Joint numerical searches do not certify equality.
+
+## What transfers from this project
+
+The event-only monitor and unmarked replacement convention are those of [our model](model.md): each chosen pair is a uniform mixture of its sixteen supported Pauli errors, including identities. The syndrome-conditioned grouping from [finite fidelity and noisy flags](robustness.md) now groups all ten location flags into payoff operators for the four possible residual logical Paulis. For a zero syndrome all ten cases are identities; each nonzero syndrome yields four pair labels incident on the site of its unique weight-one representative, and three groups of two pair labels forming the perfect matchings of the other four sites. Each of the five site partitions occurs three times.
+
+The previous [18-qubit exact construction](construction.md) and [delayed flag-memory theorem](delayed-flag-memory.md) are unchanged: they concern a different, structured event family, a four-dimensional flag, and exact recovery rather than maximum finite fidelity. The new separation concerns a fixed maximal-rate code and one transmitted qubit. Exact recovery on that five-qubit code still requires distinguishing all ten location labels; the one-qubit gain is an approximate, all-trial statement, not an exact graph-dimension improvement.
+
+## Sister contributions and verification
+
+- [Quantum-Delayed-Syndrome-Decoder](https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder) supplies the timing cut and the distinction between an early common POVM and late syndrome-conditioned decisions.
+- [Quantum-Singleton-Metadata-Cost](https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost) supplies the exact Singleton-saturating code setting, arbitrary-joint-decoder objective and central proof of this fixed-code result.
+
+The shared proof is maintained in [Quantum-Singleton-Metadata-Cost](https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost). It enumerates the 160 equally weighted location–Pauli trials, establishes the exact early and binary optima, reduces arbitrary late recovery to conditional flag discrimination, and records the remaining global optimization gap. See the [shared proof and verification route](https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost/blob/main/science/five_qubit_flag_memory.md).

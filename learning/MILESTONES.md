@@ -358,10 +358,10 @@ The first 12 milestones build the shared framework from a replaced carrier to lo
 
 **Central question.** When does a quantum flag need fewer dimensions than a classical alphabet?
 
-**Understanding target.** Reconstruct the route from replacement events through cross terms, graph realization, syndrome-dependent decoding and exact rates. State the one-shot transmission and storage costs, the scope of the finite-noise comparison and how the transmission answer changes with encoder redesign.
+**Understanding target.** Reconstruct the route from replacement events through cross terms, graph realization, syndrome-dependent decoding and exact rates. State the one-shot transmission and storage costs, the scope of the finite-noise comparison and how the transmission answer changes with encoder redesign. Compare the fixed five-qubit Singleton example: distinguish the exact optimized early and binary scores from the bounded unrestricted optimum, without changing the 18-qubit exact flag result.
 
 **Dependencies.** [M12](#m12-the-complete-operational-problem), [M21](#m21-exact-one-shot-costs), [M23](#m23-exact-regularized-rates), [M25](#m25-reading-a-finite-robustness-guarantee), [M26](#m26-why-every-encoder-needs-some-flag), [M27](#m27-a-redesigned-encoder-with-a-one-bit-flag), [M28](#m28-what-check-locality-constrains), [M29](#m29-foundations-construction-and-verification).
 
 **Conceptual connection.** One operational account now links physical noise, the decoder's local information and the cost of the monitor's message.
 
-**Sources.** [Model and exact graph criterion](../science/model.md) · [Nine-pair construction and decoder](../science/construction.md) · [One-shot and repeated-use costs](../science/rates.md) · [Delayed flag memory](../science/delayed-flag-memory.md) · [Finite fidelity and noise](../science/robustness.md)
+**Sources.** [Model and exact graph criterion](../science/model.md) · [Nine-pair construction and decoder](../science/construction.md) · [One-shot and repeated-use costs](../science/rates.md) · [Delayed flag memory](../science/delayed-flag-memory.md) · [Finite fidelity and noise](../science/robustness.md) · [Five-qubit sister result](../science/five-qubit-flag-memory.md)

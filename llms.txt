@@ -10,6 +10,7 @@
 - [Independent repetitions and flag rates](science/rates.md)
 - [Exact coherent and classical storage before the syndrome](science/delayed-flag-memory.md)
 - [Classical fidelity and flag noise](science/robustness.md)
+- [Five-qubit Singleton flag memory: exact early and binary fidelity, arbitrary-recovery gap](science/five-qubit-flag-memory.md)
 - [Attribution and related work](science/related-work.md)
 
 ## Learning and reproduction
