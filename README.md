@@ -24,6 +24,10 @@ If the receiver processes the flag before seeing the data or syndrome, a four-di
 
 The [memory theorem](science/delayed-flag-memory.md) gives the exact tradeoff for independent blocks of the supplied encoder, including jointly encoded flags of minimum incoming dimension. [Quantum-Delayed-Syndrome-Decoder](https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder) studies the same timing question for supplied nonorthogonal site flags.
 
+## Sister result on one-qubit metadata at the Singleton boundary
+
+For the fixed five-qubit $`[[5,1,3]]`$ code, uniformly replace one of its ten pairs by maximally mixed qubits. A monitor knowing only the pair sends one unassisted qubit before any data or syndrome arrive. Measuring this qubit early, even with unlimited classical storage and optimized flag states, gives optimal all-trial entanglement fidelity $`41/80`$. Retaining it allows $`(47+9\sqrt5)/128`$ (approximately 0.524411), the exact optimum with binary final flag decisions and also the unrestricted recovery optimum for the specified ten equatorial flags. The effective flag POVM then has one nonzero correction effect for the zero syndrome and two for each of the other fifteen. The global optimum allowing arbitrary flag states and joint recovery obeys $`(47+9\sqrt5)/128\le F_e^*\le0.52795`$; see the central proof for the exact converse. Joint numerical searches do not certify equality. See [Quantum-Singleton-Metadata-Cost](https://github.com/GoGoKo699/Quantum-Singleton-Metadata-Cost), [the five-qubit sister result](science/five-qubit-flag-memory.md) and [Quantum-Delayed-Syndrome-Decoder](https://github.com/GoGoKo699/Quantum-Delayed-Syndrome-Decoder). The earlier 18-qubit exact storage comparison is unchanged.
+
 ## Read the science
 
 - [Model and exact flag costs](science/model.md) defines which pairs of events require distinguishable messages.

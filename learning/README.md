@@ -6,3 +6,5 @@ An event monitor knows which carriers in an encoded block were replaced. The dec
 - [Watrous bridge](WATROUS_BRIDGE.md) connects the project's channel, measurement and fidelity conventions to John Watrous's *The Theory of Quantum Information* (Cambridge University Press, 2018).
 - [30-milestone map](MILESTONES.md) follows the scientific arguments from physical replacement to the exact flag costs, repeated uses, delayed storage and the role of the encoder.
 - [Science](../science/README.md) gives the claims and proofs. [Verification](../verification/README.md) reproduces the finite certificates.
+
+- [Five-qubit sister result](../science/five-qubit-flag-memory.md) provides a separate finite-fidelity comparison with one transmitted flag qubit and delayed syndrome.
